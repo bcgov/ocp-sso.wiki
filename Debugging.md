@@ -8,13 +8,26 @@ connect
 1. Add Handler
 ```
 /subsystem=logging/logger=org.keycloak:add(level=DEBUG)
+
+/subsystem=logging/logger=io.undertow:add(level=DEBUG)
+/subsystem=logging/logger=io.undertow:write-attribute(name="level", value="DEBUG")
+
 ```
 1. Set Log Level
 ```
 /subsystem=logging/logger=org.keycloak:add(level=TRACE)
 /subsystem=logging/logger=org.keycloak:write-attribute(name="level", value="DEBUG")
 
+
+
 /subsystem=logging/root-logger=ROOT:write-attribute(name="level", value="DEBUG")
+```
+1. Request Dump
+```
+/subsystem=undertow/configuration=filter/custom-filter=request-dumper:add(class-name="io.undertow.server.handlers.RequestDumpingHandler",  module="io.undertow.core")
+
+/subsystem=undertow/server=default-server/host=default-host/filter-ref=request-dumper:add
+
 ```
 
 ```
