@@ -17,7 +17,7 @@ select setting::int max_conn from pg_settings where name=$$max_connections$$;
 ## Find iddling connections
 ```
 SELECT * FROM pg_stat_activity WHERE datname = 'rhsso';
-SELECT state, query_start, client_addr, client_hostname, application_name, usename FROM pg_stat_activity WHERE datname = 'rhsso';
+SELECT state, query_start, client_addr, client_hostname, application_name, usename, DATE_TRUNC('second',NOW()-query_start) AS age FROM pg_stat_activity WHERE datname = 'rhsso';
 
 #count by client/IP
 SELECT client_addr, count(1) FROM pg_stat_activity WHERE datname = 'rhsso' GROUP BY client_addr, state;
