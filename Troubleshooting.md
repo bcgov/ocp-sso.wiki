@@ -10,13 +10,14 @@ select count(*) used from pg_stat_activity WHERE datname = 'rhsso';
 
 ## Check `max_connections`
 ```
-select setting::int max_conn from pg_settings where name=$$max_connections$$
+select setting::int max_conn from pg_settings where name=$$max_connections$$;
 
 ```
 
 ## Find iddling connections
 ```
-SELECT state, query_start, client_addr, client_hostname FROM pg_stat_activity WHERE datname = 'rhsso';
+SELECT * FROM pg_stat_activity WHERE datname = 'rhsso';
+SELECT state, query_start, client_addr, client_hostname, application_name, usename FROM pg_stat_activity WHERE datname = 'rhsso';
 
 #count by client/IP
 SELECT client_addr, count(1) FROM pg_stat_activity WHERE datname = 'rhsso' GROUP BY client_addr, state;
@@ -24,5 +25,39 @@ SELECT client_addr, count(1) FROM pg_stat_activity WHERE datname = 'rhsso' GROUP
 #count by client/IP + state
 SELECT client_addr, state, count(1) FROM pg_stat_activity WHERE datname = 'rhsso' GROUP BY client_addr, state;
 
+```
+
+# JBoss
+
+## Connect to jbosscli:
+```
+/opt/eap/bin/jboss-cli.sh -c
+```
+## DataSource
+```
+#enable all statistics
+/subsystem=datasources/xa-data-source=sso_postgresql-DB:write-attribute(name=statistics-enabled, value=true)
+
+# Enable only connection pool statistics
+/subsystem=datasources/xa-data-source=sso_postgresql-DB/statistics=pool:write-attribute(name=statistics-enabled,value=true)
+
+#reload
+/:reload
+
+# read statistics of the pool
+/subsystem=datasources/xa-data-source=sso_postgresql-DB/statistics=pool:read-resource(include-runtime=true)
+
+# read statistic of the jdbc/drive
+/subsystem=datasources/xa-data-source=sso_postgresql-DB/statistics=jdbc:read-resource(include-runtime=true)
+
+# read all statistics
+/subsystem=datasources/xa-data-source=sso_postgresql-DB:read-resource(include-runtime=true,recursive=true)
+
+
+#Change the max-pool-size :
+#/subsystem=datasources/xa-data-source=sso_postgresql-DB:write-attribute(name=max-pool-size,value=20)
 
 ```
+
+# Configuration Files
+- /opt/eap/standalone/configuration/standalone-openshift.xml
