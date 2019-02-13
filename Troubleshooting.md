@@ -11,7 +11,8 @@ select count(*) used from pg_stat_activity WHERE datname = 'rhsso';
 ## Check `max_connections`
 ```
 select setting::int max_conn from pg_settings where name=$$max_connections$$;
-
+# or 
+SHOW max_connections;
 ```
 
 ## Find iddling connections
