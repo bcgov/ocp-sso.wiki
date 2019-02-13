@@ -62,3 +62,9 @@ SELECT client_addr, state, count(1) FROM pg_stat_activity WHERE datname = 'rhsso
 
 # Configuration Files
 - /opt/eap/standalone/configuration/standalone-openshift.xml
+
+
+## Monitor liveness
+```
+watch --interval 2 curl -sI https://sso-dev.pathfinder.gov.bc.ca/auth/
+```
