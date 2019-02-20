@@ -47,9 +47,13 @@
   ```
   # check "state" = "running" . and "Lag in MB" = 0
   ```
-- Start new cluster
+- Stop new cluster
   ```
   oc -n devops-sso-dev scale --replicas=0 statefulset/sso-pgsql-dev-0
+  ```
+- Update cluster ConfigMap to match previous cluster
+  ```
+  oc -n devops-sso-dev annotate configmap/sso-pgsql-dev-0-config 'initialize=??'
   ```
 - Restore original statefulset configuration
   ```
