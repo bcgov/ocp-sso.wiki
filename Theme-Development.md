@@ -1,4 +1,4 @@
-1. Scale pods for SSO to 0
+1. Scale pods for SSO to 1
 2. take a copy of `/opt/eap/standalone/configuration/standalone-openshift.xml`
    ```
    oc cp {POD}:/opt/eap/standalone/configuration/standalone-openshift.xml ./standalone-openshift.xml
