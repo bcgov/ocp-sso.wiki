@@ -1,0 +1,25 @@
+1. Scale pods for SSO to 0
+2. take a copy of `/opt/eap/standalone/configuration/standalone-openshift.xml`
+   ```
+   oc cp {POD}:/opt/eap/standalone/configuration/standalone-openshift.xml ./standalone-openshift.xml
+   ```
+3. Update to enable reload
+   ```
+   sed -i -e 's|<staticMaxAge>2592000</staticMaxAge>|<staticMaxAge>-1</staticMaxAge>|g' standalone-openshift.xml
+   sed -i -e 's|<cacheThemes>true</cacheThemes>|<cacheThemes>false</cacheThemes>|g' standalone-openshift.xml
+   sed -i -e 's|<cacheTemplates>true</cacheTemplates>|<cacheTemplates>false</cacheTemplates>|g' standalone-openshift.xml
+   ```
+   Note: make sure the values have been updated.
+   reference: https://www.keycloak.org/docs/3.4/server_development/index.html#creating-a-theme
+4. Send the updated file back to the pod
+   ```
+   oc cp ./standalone-openshift.xml {POD}:/opt/eap/standalone/configuration/standalone-openshift.xml
+   ```
+5. Reload Jboss
+   ```
+    # Connect to the running pod
+    # run
+    /opt/eap/bin/jboss-cli.sh -c
+    # and then:
+    /:reload
+   ```
