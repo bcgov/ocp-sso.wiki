@@ -23,3 +23,12 @@
     # and then:
     /:reload
    ```
+
+6. Update the theme folder
+   ```
+    oc cp src/main/resources/theme/bcgov {}:/opt/jboss/keycloak/themes/
+   ```
+   a. You can also use `oc rsync` to listen for changes and auto-update
+      ```
+      oc rsync --watch --no-perms src/main/resources/theme/bcgov /opt/jboss/keycloak/themes/
+      ```
