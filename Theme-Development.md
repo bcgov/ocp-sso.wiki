@@ -22,6 +22,8 @@
     /opt/eap/bin/jboss-cli.sh -c
     # and then:
     /:reload
+    # exit jboss cli:
+    exit
    ```
 
 6. Update the theme folder
