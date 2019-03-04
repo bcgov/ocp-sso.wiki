@@ -26,9 +26,9 @@
 
 6. Update the theme folder
    ```
-    oc cp src/main/resources/theme/bcgov {}:/opt/jboss/keycloak/themes/
+    oc cp src/main/resources/theme/bcgov {}:/opt/eap/themes/
    ```
    a. You can also use `oc rsync` to listen for changes and auto-update
       ```
-      oc rsync --watch --no-perms src/main/resources/theme/bcgov /opt/jboss/keycloak/themes/
+      oc rsync --watch --no-perms src/main/resources/theme/bcgov /opt/eap/themes/
       ```
