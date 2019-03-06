@@ -28,7 +28,7 @@
 
 6. Update the theme folder
    ```
-    oc cp src/main/resources/theme/bcgov {}:/opt/eap/themes/
+    oc cp src/main/resources/theme/bcgov {POD}:/opt/eap/themes/
    ```
    a. You can also use `oc rsync` to listen for changes and auto-update
       ```
