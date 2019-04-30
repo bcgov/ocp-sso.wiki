@@ -1,6 +1,6 @@
 Using jboss-cli
 ```
-/opt/eap/bin/jboss-cli.sh
+/opt/eap/bin/jboss-cli.sh -c
 ```
 ```
 connect
@@ -8,6 +8,7 @@ connect
 1. Add Handler
 ```
 /subsystem=logging/logger=org.keycloak:add(level=DEBUG)
+/subsystem=logging/logger=org.keycloak:write-attribute(name="level", value="DEBUG")
 
 /subsystem=logging/logger=io.undertow:add(level=DEBUG)
 /subsystem=logging/logger=io.undertow:write-attribute(name="level", value="DEBUG")
@@ -17,6 +18,7 @@ connect
 ```
 /subsystem=logging/logger=org.keycloak:add(level=TRACE)
 /subsystem=logging/logger=org.keycloak:write-attribute(name="level", value="DEBUG")
+/subsystem=logging/logger=org.keycloak:write-attribute(name="level", value="WARN")
 
 
 
