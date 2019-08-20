@@ -65,6 +65,10 @@ SELECT client_addr, state, count(1) FROM pg_stat_activity WHERE datname = 'rhsso
 oc -n devops-sso-prod rsh sso-prod-8-nkv46 /opt/eap/bin/jboss-cli.sh -c '--command=/subsystem=datasources/xa-data-source=db_postgresql-DB:flush-all-connection-in-pool()'
 ```
 
+# flush connection pool for all pods of a deployment config
+```
+oc -n devops-sso-dev get pod -l 'deploymentConfig=sso-dev' -o custom-columns=NAME:.metadata.name --no-headers=true | xargs -I {} oc -n devops-sso-dev rsh {} /opt/eap/bin/jboss-cli.sh -c '--command=/subsystem=datasources/xa-data-source=db_postgresql-DB:flush-all-connection-in-pool()'
+```
 # Configuration Files
 - /opt/eap/standalone/configuration/standalone-openshift.xml
 
