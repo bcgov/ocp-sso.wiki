@@ -9,7 +9,7 @@ Red Hat SSO 7.3 <-> Keycloak 4.8
   * [Keycloak 4.8](https://access.redhat.com/articles/2342881)
   * [Realm Admin guide](https://access.redhat.com/documentation/en-us/red_hat_single_sign-on/7.3/html/server_administration_guide/index)
   * [API usage](https://access.redhat.com/webassets/avalon/d/red-hat-single-sign-on/version-7.3/restapi/)
-
+* [Red Hat SSO Releases Roadmap](https://access.redhat.com/solutions/3296901)
 
 ### For KeyCloak Operation team:
 - find useful docs from 2.* wikis
