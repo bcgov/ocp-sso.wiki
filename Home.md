@@ -11,10 +11,13 @@ Red Hat SSO 7.3 <-> Keycloak 4.8
   * [API usage](https://access.redhat.com/webassets/avalon/d/red-hat-single-sign-on/version-7.3/restapi/)
 * [Red Hat SSO Releases Roadmap](https://access.redhat.com/solutions/3296901)
 
+### New to the SSO Service?
+- see onboarding document from 1.* wikis
+
 ### For KeyCloak Operation team:
 - find useful docs from 2.* wikis
 
-### For KeyCloak Realm Admin users:
+### For KeyCloak Realm Admins and Development Teams:
 - find useful docs from 3.* wikis
 
 ### Readings for OAuth 2.0:
