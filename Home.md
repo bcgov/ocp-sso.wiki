@@ -4,6 +4,8 @@ Welcome to the ocp-sso wiki!
 
 Red Hat SSO 7.3 <-> Keycloak 4.8
 
+We are currently working on upgrading RHSSO 7.3 to 7.4, please stay tune on #sso RocketChat channel for updates and notifications!
+
 ### Documents/instruction on usage:
 * [Red Hat SSO 7.3](https://access.redhat.com/documentation/en-us/red_hat_single_sign-on/7.3/)
   * [Keycloak 4.8](https://access.redhat.com/articles/2342881)
