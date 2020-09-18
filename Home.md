@@ -2,15 +2,13 @@ Welcome to the ocp-sso wiki!
 
 ### Current Version:
 
-Red Hat SSO 7.3 <-> Keycloak 4.8
-
-We are currently working on upgrading RHSSO 7.3 to 7.4, please stay tune on #sso RocketChat channel for updates and notifications!
+Red Hat SSO 7.4.2.GA <-> Keycloak 9.0.5
 
 ### Documents/instruction on usage:
-* [Red Hat SSO 7.3](https://access.redhat.com/documentation/en-us/red_hat_single_sign-on/7.3/)
-  * [Keycloak 4.8](https://access.redhat.com/articles/2342881)
-  * [Realm Admin guide](https://access.redhat.com/documentation/en-us/red_hat_single_sign-on/7.3/html/server_administration_guide/index)
-  * [API usage](https://access.redhat.com/webassets/avalon/d/red-hat-single-sign-on/version-7.3/restapi/)
+* [Red Hat SSO 7.4](https://access.redhat.com/documentation/en-us/red_hat_single_sign-on/7.4/)
+  * [Keycloak 9.0](https://access.redhat.com/articles/2342881)
+  * [Realm Admin guide](https://access.redhat.com/documentation/en-us/red_hat_single_sign-on/7.4/html/server_administration_guide/index)
+  * [API usage](https://access.redhat.com/webassets/avalon/d/red-hat-single-sign-on/version-7.4/restapi/)
 * [Red Hat SSO Releases Roadmap](https://access.redhat.com/solutions/3296901)
 
 ### New to the SSO Service?
