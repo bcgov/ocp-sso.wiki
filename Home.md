@@ -4,6 +4,8 @@ Welcome to the ocp-sso wiki!
 
 Red Hat SSO 7.4.2.GA <-> Keycloak 9.0.5
 
+For Red Hat SSO & Keycloak version information, please see this link: https://access.redhat.com/articles/2342881
+
 ### Documents/instruction on usage:
 * [Red Hat SSO 7.4](https://access.redhat.com/documentation/en-us/red_hat_single_sign-on/7.4/)
   * [Keycloak 9.0](https://access.redhat.com/articles/2342881)
