@@ -41,3 +41,27 @@ Over a two week period:
 - Historical Memory Peak: `144Gb` 
 > the memory has no limit and can increase to available memory on the app node. I do not think this number is statistically relevant. 
 
+
+## Resource Baseline from K6 testing:
+To capture the baseline of resource require, repeat K6 test cases with different configuration and capture the test results and resource status. Please note that the test case simulates the total traffic coming to the test SSO instance.
+
+### Test config:
+- each test suit will run for 5 mins (300 sec)
+- iterate with 3 KC users
+- run the same test config for 5 times in obtain average, starting from 40 VU per sec, and increase to 120
+
+### App config:
+- 3 sso pods
+- no autoscaler
+
+### Results:
+>This is currently in progress
+
+All test cases passed, with average request duration time around 250ms.
+
+| Concurrent sessions | avg request duration time | avg SSO app pod CPU & Memory peak | avg DB pod CPU & Memory peak |
+|--- |--- |--- |--- |
+| 40 | 243.85ms | 0.52 cores & 569 MiB | 0.2 cores & 689.3 MiB|
+| 60 | ? | ? | ? |
+| 80 | ? | ? | ? |
+| 120 | ? | ? | ? |
