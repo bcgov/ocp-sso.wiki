@@ -43,19 +43,20 @@ Over a two week period:
 
 
 ## Resource Baseline from K6 testing:
-To capture the baseline of resource require, repeat K6 test cases with different configuration and capture the test results and resource status. Please note that the test case simulates the total traffic coming to the test SSO instance.
+To capture the baseline of resource require, repeat K6 test suits with different level of user load and analyze the average test results and resource status. K6 test cases are designed to simulate common SSO usage; running tests with concurrent sessions represent the total traffic coming to an SSO instance. The tested SSO instance is deployed in sandbox environment with the same configuration as of production SSO and same production database size.
 
 ### Test config:
 - each test suit will run for 5 mins (300 sec)
 - iterate with 3 KC users
-- run the same test config for 5 times in obtain average, starting from 40 VU per sec, and increase to 120
+- run the same test config for at least 5 times to obtain an average
+- starting from 40 VU per sec, and increase to 120
 
-### App config:
-- 3 sso pods
+### Application config:
+- 3 SSO app pods
 - no autoscaler
 
 ### Results:
->This is currently in progress
+>Result collection is currently in progress
 
 All test cases passed, with average request duration time around 250ms.
 
