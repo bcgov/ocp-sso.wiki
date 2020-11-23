@@ -58,14 +58,17 @@ To capture the baseline of resource require, repeat K6 test suits with different
 ### Results:
 >Result collection is currently in progress
 
-All test cases passed, with average request duration time around 250ms - 1.3s. Quickest request ~5ms and slowest would reach 15s.
+**Test results:**
+- All test cases passed with no error message or logs from SSO pods
+- **Average** request duration time: 250ms - 2s
+- Quickest request duration time: ~5ms with 40VU
+- Slowest request duration time: ~ 17s with 120UV
+  - starting at 80VU, the longest request duration would reach more than 10s, which is caused by BD connection slowness (primary pod approaching/over CPU limit)
+- 60UV seemed to be a good baseline for testing on common SSO operational tasks
 
 | Concurrent sessions | avg request duration time | max request duration time | avg SSO app pods CPU & Memory peak | avg DB primary pod CPU & Memory peak |
 |--- |--- |--- |--- |--- |
 | 40 | 243.85ms | 4.7s | 0.52 cores & 569 MiB | 0.2 cores & 689.3 MiB|
 | 60 | 683.76ms | 6.5s | 0.47 cores & 600 MiB | 0.226 cores & 699 MiB|
 | 80 | 1.31s | 14s | 0.53 cores & 613 MiB | 0.249 cores & 694 MiB |
-| 120 | ? | ? | ? | ? |
-
-Notes:
-- starting at 80VU, the longest request duration would reach 10-14s, which is caused by BD connection slowness (primary pod hitting CPU limit)
+| 120 | 2.3s | 17s | 0.6 cores & 630 MiB | 0.253 cores & 710 MiB |
