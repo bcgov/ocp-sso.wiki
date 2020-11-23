@@ -56,9 +56,6 @@ To capture the baseline of resource require, repeat K6 test suits with different
 - no autoscaler
 
 ### Results:
->Result collection is currently in progress
-
-**Test results:**
 - All test cases passed with no error message or logs from SSO pods
 - **Average** request duration time: 250ms - 2s
 - Quickest request duration time: ~5ms with 40VU
@@ -72,3 +69,15 @@ To capture the baseline of resource require, repeat K6 test suits with different
 | 60 | 683.76ms | 6.5s | 0.47 cores & 600 MiB | 0.226 cores & 699 MiB|
 | 80 | 1.31s | 14s | 0.53 cores & 613 MiB | 0.249 cores & 694 MiB |
 | 120 | 2.3s | 17s | 0.6 cores & 630 MiB | 0.253 cores & 710 MiB |
+
+
+## Service Expectations
+Running K6 test suits (with baseline config) while executing specific operational task. The average test result would serve as an indicator of service expectation during those different operational tasks, such as service downtime or slowness duration. The following are the most common tasks identified and the corresponding service behaviour.
+
+### Test and Application config:
+- same as baseline config
+- currently using 60UV
+
+### DB Operational tasks
+>Result collection is currently in progress
+
