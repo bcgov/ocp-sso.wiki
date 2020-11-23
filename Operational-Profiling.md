@@ -60,12 +60,12 @@ To capture the baseline of resource require, repeat K6 test suits with different
 
 All test cases passed, with average request duration time around 250ms - 1.3s. Quickest request ~5ms and slowest would reach 15s.
 
-| Concurrent sessions | avg request duration time | avg SSO app pod CPU & Memory peak | avg DB pod CPU & Memory peak |
-|--- |--- |--- |--- |
-| 40 | 243.85ms | 0.52 cores & 569 MiB | 0.2 cores & 689.3 MiB|
-| 60 | ? | ? | ? |
-| 80 | 1.31s | 0.53 cores & 613 MiB | 0.249 cores & 694 Mi |
-| 120 | ? | ? | ? |
+| Concurrent sessions | avg request duration time | max request duration time | avg SSO app pod CPU & Memory peak | avg DB pod CPU & Memory peak |
+|--- |--- |--- |--- |--- |
+| 40 | 243.85ms | 4.7s | 0.52 cores & 569 MiB | 0.2 cores & 689.3 MiB|
+| 60 | 683.76ms | 6.5s | 0.47 cores & 600 MiB | 0.226 cores & 699 MiB|
+| 80 | 1.31s | 14s | 0.53 cores & 613 MiB | 0.249 cores & 694 MiB |
+| 120 | ? | ? | ? | ? |
 
 Notes:
 - starting at 80VU, the longest request duration would reach 10-14s, which is caused by BD connection slowness (primary pod hitting CPU limit)
