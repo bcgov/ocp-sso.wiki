@@ -4,7 +4,7 @@ Welcome to the OpenShift Container Platform (OCP) Single Sign-On (SSO) Wiki!
 
 For Red Hat SSO & Keycloak version information, please see this link: https://access.redhat.com/articles/2342881
 
-### Documents/instruction on usage:
+### Documents and Instructions on Usage:
 * [Red Hat SSO (Keycloak)](https://access.redhat.com/documentation/en-us/red_hat_single_sign-on/7.4/)
   * [Realm Admin guide](https://access.redhat.com/documentation/en-us/red_hat_single_sign-on/7.4/html/server_administration_guide/index)
   * [API usage](https://access.redhat.com/webassets/avalon/d/red-hat-single-sign-on/version-7.4/restapi/)
