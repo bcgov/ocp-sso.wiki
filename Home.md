@@ -6,7 +6,6 @@ For Red Hat SSO & Keycloak version information, please see this link: https://ac
 
 ### Documents/instruction on usage:
 * [Red Hat SSO](https://access.redhat.com/documentation/en-us/red_hat_single_sign-on/7.4/)
-  * [Keycloak](https://access.redhat.com/articles/2342881)
   * [Realm Admin guide](https://access.redhat.com/documentation/en-us/red_hat_single_sign-on/7.4/html/server_administration_guide/index)
   * [API usage](https://access.redhat.com/webassets/avalon/d/red-hat-single-sign-on/version-7.4/restapi/)
 
