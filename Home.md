@@ -11,13 +11,13 @@ For Red Hat SSO & Keycloak version information, please see this link: https://ac
 
 
 ### New to the SSO Service?
-- see onboarding document from 1.* wikis
+- Please follow the links in the menu on the right side of this screen for further information
 
 ### For KeyCloak Operation team:
-- find useful docs from 2.* wikis
+- Please follow the links in the menu on the right side of this screen for further information
 
 ### For KeyCloak Realm Admins and Development Teams:
-- find useful docs from 3.* wikis
+- Please follow the links in the menu on the right side of this screen for further information
 
 ### Readings for OAuth 2.0:
 - https://tools.ietf.org/html/rfc6749
