@@ -1,0 +1,13 @@
+**THIS IS A TEST - PLEASE DON'T USE**
+
+<div>
+<form action="https://github.com/bcgov/ocp-sso/issues/new">
+  <label for="lables1">Labels:</label><br>
+  <input type="text" id="labels1" name="labels1" value="sso"><be>
+  <label for="title1">Title:</label><br>
+  <input type="text" id="title1" name="title1" value="Enter summary here"><br>
+  <label for="template1">Template:</label><br>
+  <input type="text" id="template1" name="template1" value="test.md"><br><br>
+  <input type="submit" value="Submit">
+</form> 
+</div>
