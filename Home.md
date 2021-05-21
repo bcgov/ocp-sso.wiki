@@ -1,6 +1,6 @@
 Welcome to the OpenShift Container Platform (OCP) Single Sign-On (SSO) Wiki!
 
-### Current Version:
+### Current Version: 7.4.4.GA
 
 For Red Hat SSO & Keycloak version information, please see this link: https://access.redhat.com/articles/2342881
 
