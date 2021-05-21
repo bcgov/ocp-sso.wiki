@@ -1,6 +1,6 @@
 # User Guide
 
-- Overview for Customers
+- [Overview for Customers](#https://github.com/bcgov/ocp-sso/wiki)
 - [SSO Onboarding](#https://github.com/bcgov/ocp-sso/wiki/SSO-Onboarding)
 - [BC Services Card Integration](#https://github.com/bcgov/ocp-sso/wiki/BC-Service-Card-Integration)
 - [Identity Provider Attribute Mapping](#https://github.com/bcgov/ocp-sso/wiki/Identity-Provider-Attribute-Mapping)
