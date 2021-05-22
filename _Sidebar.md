@@ -5,6 +5,7 @@
 - [BC Services Card Integration](https://github.com/bcgov/ocp-sso/wiki/BC-Service-Card-Integration)
 - [Identity Provider Attribute Mapping](https://github.com/bcgov/ocp-sso/wiki/Identity-Provider-Attribute-Mapping)
 - [Useful References](https://github.com/bcgov/ocp-sso/wiki/Useful-References)
+- [Handling Authorization](https://github.com/bcgov/ocp-sso/wiki/Handling-Authorization)
 
 # Operations Guide
 
