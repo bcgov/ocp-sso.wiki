@@ -2,6 +2,9 @@
 
 For Red Hat SSO & Keycloak version information, please see this link: https://access.redhat.com/articles/2342881
 
+### How to set up and use your KeyCloak CLient
+- [How OIDC authorization code flow works with a public client](https://www.pingidentity.com/en/company/blog/posts/2018/securely-using-oidc-authorization-code-flow-public-client-single-page-apps.html)
+
 ### Documents and Instructions on Usage:
 * [Red Hat SSO (Keycloak)](https://access.redhat.com/documentation/en-us/red_hat_single_sign-on/7.4/)
   * [Realm Admin guide](https://access.redhat.com/documentation/en-us/red_hat_single_sign-on/7.4/html/server_administration_guide/index)
