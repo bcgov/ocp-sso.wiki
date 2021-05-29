@@ -2,10 +2,10 @@
 
 - [Overview for Customers](https://github.com/bcgov/ocp-sso/wiki)
 - [SSO Onboarding](https://github.com/bcgov/ocp-sso/wiki/SSO-Onboarding)
+- [Using Your SSO Client](https://github.com/bcgov/ocp-sso/wiki/Using-Your-SSO-Client)
 - [BC Services Card Integration](https://github.com/bcgov/ocp-sso/wiki/BC-Service-Card-Integration)
 - [Identity Provider Attribute Mapping](https://github.com/bcgov/ocp-sso/wiki/Identity-Provider-Attribute-Mapping)
 - [Useful References](https://github.com/bcgov/ocp-sso/wiki/Useful-References)
-- [Handling Authorization](https://github.com/bcgov/ocp-sso/wiki/Handling-Authorization)
 
 # Operations Guide
 
@@ -19,3 +19,4 @@
 - [Default Realm Settings](https://github.com/bcgov/ocp-sso/wiki/Default-Realm-Settings)
 - [Accessing Garbage Collection Logs](https://github.com/bcgov/ocp-sso/wiki/Accessing-Garbage-Collection-Logs)
 - [Operational Profiling](https://github.com/bcgov/ocp-sso/wiki/Operational-Profiling)
+
