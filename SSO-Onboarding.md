@@ -12,6 +12,9 @@ The SSO team will provision your DEV, TEST, and PROD clients. You will be provid
 ## Get approval from IDIM for BCeID (if applicable)
 For teams requesting access to BCeID, there is an approval process. The IDIM team will review this information in your request and will be in touch with you at the email provided. When the approval process is complete, the SSO team will provide the client name and secret for the PROD client via a secure channel.
 
+## Start using your OIDC client configuration
+Once you have your client details, you can configure your application to use the service for your application login. For helpful advice on integration see [Using Your SSO Client](https://github.com/bcgov/ocp-sso/wiki/Using-Your-SSO-Client).
+
 ## Get help and advice from the SSO Community
 
 Many development teams have gone through similar processes in exploring SSO integration with their applications. When you have questions or issues, it is highly likely that someone in the community has had a similar experience previously. These issues may already have a solution or are actively resolving. Here are some ways to get SSO help:
