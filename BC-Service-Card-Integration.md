@@ -6,10 +6,6 @@ The IDIM team that manages BCSC integration is responsible for safeguarding the 
 
 ## Options for Teams with BCSC Requirements
 
-### **Deprecated:** Obtain a dedicated KeyCloak realm on the OCP-SSO server
-
-If the service gets to the point where there are "slots" to create new dedicated realms, a BCSC identity provider can be securely configured within a realm dedicated to your team. For now, we are unable to offer new realms while we work to reduce the number down to a manageable size.
-
 ### Join an Existing Dedicated Realm on the OCP-SSO server
 
 With approval from IDIM, it is possible to join an existing realm that shares the same security context as your application and already has BCSC set up. This generally means that the existing clients are all from the same ministry or sector and have the same requirements for personal information through the login process.
@@ -21,6 +17,10 @@ Since IDIM provides an OIDC service for BCSC, your app can integrate directly wi
 ### Configure and Manage Your Own Dedicated KeyCloak Server
 
 KeyCloak runs on JBoss quite happily in a Docker container with a PostgreSQL backend. If you really need features provided by KeyCloak and you want to integrate with BCSC, it's possible to run your own KeyCloak server and configure your connection to BCSC by setting up your own OIDC IDP.
+
+### **Deprecated:** Obtain a Dedicated KeyCloak Realm on the OCP-SSO Server
+
+If the service gets to the point where there are "slots" to create new dedicated realms, a BCSC identity provider can be securely configured within a realm dedicated to your team. For now, we are unable to offer new realms while we work to reduce the number down to a manageable size.
 
 ### Other?
 
