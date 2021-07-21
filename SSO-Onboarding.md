@@ -1,25 +1,25 @@
-# Onboarding to the BC Government Single Sign-On (SSO) Service
+# Onboarding to the Pathfinder SSO Service
 
 ## Make a DevOps request
-Go to the [DevOps Requests Page](https://github.com/BCDevOps/devops-requests/issues) and create a "New Issue" of type "Request for an SSO Client in a standard realm". You will have to fill in a bunch of information and send an email to our team (see details in the issue template).
+Go to the [DevOps Requests Page](https://github.com/BCDevOps/devops-requests/issues) and create a "New Issue" of type "Request for a Pathfinder SSO Client in a standard realm". You will have to fill in a bunch of information and send an email to our team (see details in the issue template).
 
-## Meet the SSO team
-The SSO team will book a meeting with your product owner to make sure we are all on the same page. 
+## Meet the Pathfinder SSO team
+The Pathfinder SSO team will book a meeting with your product owner to make sure we are all on the same page. 
 
 ## Receive client details
-The SSO team will provision your DEV, TEST, and PROD clients. You will be provided the client name and secret for each environment via a secure channel. (Note: for clients requiring BCeID integration, DEV and TEST clients will be provisioned right away and the PROD client will be provisioned upon approval from the IDIM team).
+The Pathfinder SSO team will provision your DEV, TEST, and PROD clients. You will be provided the client name and secret for each environment via a secure channel. (Note: for clients requiring BCeID integration, DEV and TEST clients will be provisioned right away and the PROD client will be provisioned upon approval from the IDIM team).
 
 ## Get approval from IDIM for BCeID (if applicable)
-For teams requesting access to BCeID, there is an approval process. The IDIM team will review this information in your request and will be in touch with you at the email provided. When the approval process is complete, the SSO team will provide the client name and secret for the PROD client via a secure channel.
+For teams requesting access to BCeID, there is an approval process. The IDIM team will review this information in your request and will be in touch with you at the email provided. When the approval process is complete, the Pathfinder SSO team will provide the client name and secret for the PROD client via a secure channel.
 
 ## Start using your OIDC client configuration
 Once you have your client details, you can configure your application to use the service for your application login. For helpful advice on integration see [Using Your SSO Client](https://github.com/bcgov/ocp-sso/wiki/Using-Your-SSO-Client).
 
-## Get help and advice from the SSO Community
+## Get help and advice from the Pathfinder SSO Community
 
-Many development teams have gone through similar processes in exploring SSO integration with their applications. When you have questions or issues, it is highly likely that someone in the community has had a similar experience previously. These issues may already have a solution or are actively resolving. Here are some ways to get SSO help:
-- FAQ's - The SSO team are tracking some frequently asked questions and with answers are made available through the following link: [FAQ's](https://github.com/bcgov/ocp-sso/issues?q=is%3Aopen+is%3Aissue+label%3AFAQ).
-- We encourage you to join the SSO community on [RocketChat](https://chat.developer.gov.bc.ca/home) and post questions there. Be specific and clear when raising questions or issues and include your user case and expected results.
+Many development teams have gone through similar processes in exploring Pathfinder SSO integration with their applications. When you have questions or issues, it is highly likely that someone in the community has had a similar experience previously. These issues may already have a solution or are actively resolving. Here are some ways to get Pathfinder SSO help:
+- FAQ's - The Pathfinder SSO team tracks some frequently asked questions and with answers are made available through the following link: [FAQ's](https://github.com/bcgov/ocp-sso/issues?q=is%3Aopen+is%3Aissue+label%3AFAQ).
+- We encourage you to join the Pathfinder SSO community on [RocketChat](https://chat.developer.gov.bc.ca/home) and post questions there. Be specific and clear when raising questions or issues and include your user case and expected results.
 - If you find a problem, issue or a bug, please create a GitHub issue [here](https://github.com/bcgov/ocp-sso/issues) first, and let the team know by posting in RocketChat.
 
 Within RocketChat if you see someone asking questions or have issues for which you may have a solution, please feel free to help out and contribute in RocketChat. We very much appreciate your contributions.
