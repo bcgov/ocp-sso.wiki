@@ -5,28 +5,26 @@
 1. User Guide
 2. Operations Guide
 
-If you are intending to use the SSO service in order to provide authentication for your application, the User Guide is for you. You are on the first page.
+If you are intending to use the Pathfinder SSO service in order to provide authentication for your application, the User Guide is for you. You are on the first page.
 
-Unless you are part of the SSO Operations team (or you are operating your own SSO server and want to peruse our internal team docs), you can ignore the entire Operations Guide.
+## Why Pathfinder SSO?
 
-## Why OCP-SSO?
+The Pathfinder SSO service (also known as "KeyCloak" or "RedHat SSO"). Provides a simple way for application development teams to set up login functionality for their app from approved identity providers over a standard, secure protocol.
 
-The OCP-SSO service (also known as "KeyCloak" or "RedHat SSO"). Provides a simple way for application development teams to set up login functionality for their app from approved identity providers over a standard, secure protocol.
+An "Identity Provider" is the **holder** of the identity that is used to log in with. The Pathfinder SSO service is **NOT** an identity provider. When a user of your application logs in, they will not be providing credentials to your application directly, or even to the Pathfinder SSO service. They will be logging in directly with the identity provider. That login event is then propagated back to your application in the form of a token that proves that they have logged in correctly.
 
-An "Identity Provider" is the **holder** of the identity that is used to log in with. The OCP-SSO service is **NOT** an identity provider. When a user of your application logs in, they will not be providing credentials to your application directly, or even to the OCP-SSO service. They will be logging in directly with the identity provider. That login event is then propagated back to your application in the form of a token that proves that they have logged in correctly.
+It is totally possible for your application to integrate with any or all of the identity providers directly instead of using the Pathfinder SSO service. The benefits of using Pathfinder SSO are:
 
-It is totally possible for your application to integrate with any or all of the identity providers directly instead of using the OCP-SSO service. The benefits of using OCP-SSO are:
-
-- **Easy setup.** We've made this the #1 feature of this service. You can get your DEV, TEST, and PROD instances running against most of the available identity providers right away. The OCP-SSO service already has integrations to the following identity providers: 
+- **Easy setup.** We've made this the #1 feature of this service. You can get your DEV, TEST, and PROD instances running against most of the available identity providers right away. The Pathfinder SSO service already has integrations to the following identity providers: 
   - IDIR (BC Common Logon Page)
   - IDIR (Azure AD) -- also provides Multi-Factor Authentication capabilities
   - BCeID (BC Common Logon Page) -- Basic and Business BCeIDs are both supported.
   - GitHub
 
-- **OIDC protocol.** Where certain identity providers (BCeID in particular) support SAML protocol when used directly, OCP-SSO brokers the SAML connection and lets you use OIDC instead. OIDC is more common and simpler to set up in modern programming stacks.
+- **OIDC protocol.** Where certain identity providers (BCeID in particular) support SAML protocol when used directly, Pathfinder SSO brokers the SAML connection and lets you use OIDC instead. OIDC is more common and simpler to set up in modern programming stacks.
 - **Session Management.** Some identity providers don't offer advanced session management capabilities. 
 
-## Why NOT OCP-SSO?
+## Why **NOT** Pathfinder SSO?
 
 It is technically possible to integrate directly with the various identity providers instead of using OCP-SSO. Architectural reasons for direct integration include:
 
@@ -37,10 +35,10 @@ It is technically possible to integrate directly with the various identity provi
 
 ## What's Changed?
 
-As of 2021, the OCP-SSO service has changed it's service offering. Existing customers will not be affected, but new customers will experience a different service offering.
+As of 2021, the Pathfinder SSO service has changed it's service offering. Existing customers will not be affected, but new customers will experience a different service offering.
 
-* Previously, customers were provisioned their very own KeyCloak *realm*. A realm is like a security zone that is protected from the configuration changes made by other realms. Each team worked in their own realm and were given access to the KeyCloak administration console for their realm where they could make any changes they wanted to.
+* Previously, customers were provisioned their very own KeyCloak *realm*. A realm is like a security zone that is protected from the configuration changes made by other realms. Each team worked in their own realm and was given access to the KeyCloak administration console for their realm where they could make any changes they wanted to.
 * In 2020, the OCP-SSO service started to hit maximum capacity for realms in a way that was not possible to mitigate via the usual vertical and horizontal scaling approaches. The KeyCloak product was not designed to handle an unlimited number of realms and we managed to find the limit (unfortunately!).
 * Until such time as we have another production instance of KeyCloak that can start adding new realms, new customers will now be added to one of the specially configured *standard realms*. Instead of receiving an entire realm per team, they will receive a pre-configured client inside an existing realm. There is no compromise to the security in this configuration, but it does mean that teams will no longer receive credentials to log on to the KeyCloak server and make changes to their configuration. Changes will be made by the operations team in response to requests for now (we're working on automations to solve this problem). Although this is a compromise in terms of the flexibility of the service, it actually makes setting up simpler and faster for teams.
-* New customers get an easy-to-set-up *authentication* component. What about *authorization*? KeyCloak includes features that allow administrators to define roles and groups and assign users to these roles and groups. When a user logs in, their authorization context(s) come through to the application in the form of claims inside their token. The application can check the user's role and/or group membership and execute authorization-aware application logic based on the values. This feature is used by many of the existing applications supported by OCP-SSO (but not all of them). Because using this feature requires access to the KeyCloak administration console (or at least API) in order to administrate, it is not available to new customers that do not have their own realm (it would be a potential security breach to allow realm management in a realm shared by many applications). If you need an architectural solution for authorization, see [Handling Authorization](https://github.com/bcgov/ocp-sso/wiki/Handling-Authorization) for useful advice. We are working on providing authorization capabilities to customers in the standard realm, but at this time any authorization features must be handled by means of a request to the operations team.
+* New customers get an easy-to-set-up *authentication* component. What about *authorization*? KeyCloak includes features that allow administrators to define roles and groups and assign users to these roles and groups. When a user logs in, their authorization context(s) come through to the application in the form of claims inside their token. The application can check the user's role and/or group membership and execute authorization-aware application logic based on the values. This feature is used by many of the existing applications supported by Pathfinder SSO (but not all of them). Because using this feature requires access to the KeyCloak administration console (or at least API) in order to administrate, it is not available to new customers that do not have their own realm (it would be a potential security breach to allow realm management in a realm shared by many applications). If you need an architectural solution for authorization, see [Handling Authorization](https://github.com/bcgov/ocp-sso/wiki/Handling-Authorization) for useful advice. We are working on providing authorization capabilities to customers in the standard realm, but at this time any authorization features must be handled by means of a request to the operations team.
 
