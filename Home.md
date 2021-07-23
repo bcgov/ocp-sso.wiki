@@ -19,6 +19,7 @@ It is totally possible for your application to integrate with any or all of the 
   - IDIR (BC Common Logon Page)
   - IDIR (Azure AD) -- also provides Multi-Factor Authentication capabilities
   - BCeID (BC Common Logon Page) -- Basic and Business BCeIDs are both supported.
+  - GitHub _only in DEV and TEST environments at this time_
 
 - **OIDC protocol.** Where certain identity providers (BCeID in particular) support SAML protocol when used directly, Pathfinder SSO brokers the SAML connection and lets you use OIDC instead. OIDC is more common and simpler to set up in modern programming stacks.
 - **Session Management.** Some identity providers don't offer advanced session management capabilities. 
