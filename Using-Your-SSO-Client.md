@@ -31,4 +31,15 @@ It stays on the server. Use OCP *secrets* if you are on OpenShift. Don't put it 
 ### Do Carefully Manage Your List of Valid Redirect URIs
 Your redirect URIs should only be resources that you control. Most of the time you will only need one URI (the one that you want the client to return to after a login event).
 
+### Do Skip the KeyCloak Login Page
+In KeyCloak, if the realm that contains your client has more than one IDP configured, KeyCloak shows a page that prompts the user to select which IDP they want to log in with. Almost all teams have chosen to hide this page from their users by specifying the IDP as a query string parameter in the KeyCloak Authorization URI value behind their login button. The querystring is 'kc_idp_hint'. (The IDPs available will depend on the standard realm in which your client exists.) By specifying the IDP in this way, the user will be redirected directly to the login page for the identity provider and will not see the KeyCloak login choice page at all.
+* IDIR: kc_idp_hint=idir
+* BCeID Basic: kc_idp_hint=bceid-basic
+* BCeID Business: kc_idp_hint=bceid-business
+* BCeID Basic or Business: kc_idp_hint=bceid-basic-and-business
+* GitHub: kc_idp_hint=github (Available in DEV and TEST)
+
+### Do Validate the IDP in the JWT
+Because there are multiple IDPs available to your client in the standard realm, if your application has business logic that specifies a particular login method, you have to enforce that. For example, if your application requires BCeID to authenticate, you have to make sure that the user didn't somehow log in with IDIR instead. This is because in the standard realms there are multiple IDPs and it is theoretically possible for a user to change the IDP hint (see above) maliciously using scripting or other techniques. Your client has a mapper configured to provide the alias of the IDP that was used to log in. The name of the claim is 'identity_provider' and the possible aliases are the same as the ones that are used for the kc_idp_hint query parameter (see above).
+
 
