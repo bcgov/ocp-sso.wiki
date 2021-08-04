@@ -22,7 +22,7 @@ Since IDIM provides an OIDC service for BCSC, your app can integrate directly wi
 
 KeyCloak runs on JBoss quite happily in a Docker container with a PostgreSQL backend. If you really need features provided by KeyCloak and you want to integrate with BCSC, it's possible to run your own KeyCloak server and configure your connection to BCSC by setting up your own OIDC IDP.
 
-### **Deprecated:** Obtain a Dedicated KeyCloak Realm on the OCP-SSO Server
+### **Deprecated:** Obtain a Dedicated KeyCloak Realm on the Pathfinder SSO service
 
 If the service gets to the point where there are "slots" to create new dedicated realms, a BCSC identity provider can be securely configured within a realm dedicated to your team. For now, we are unable to offer new realms while we work to reduce the number down to a manageable size.
 
