@@ -1,15 +1,23 @@
 # Onboarding to the Pathfinder SSO Service
 
-## Make a DevOps request
+## If Your Project Requires only IDIR
+
+Use the [Pathfinder SSO Client Request Web Application](https://bcgov.github.io/sso-requests/). If you are looking for integration for IDIR login the process is completely self-serve and takes only minutes. You will need an IDIR to log in and you _should_ be a product owner, product admin, or team lead for a project.  
+
+The new tool is swiftly adding support for the BCeID request process. The GitHub-based process described below will be deprecated in Fall 2021.
+
+## If Your Project Requires BCeID
+
+### Make a DevOps request
 Go to the [DevOps Requests Page](https://github.com/BCDevOps/devops-requests/issues) and create a "New Issue" of type "Request for a Pathfinder SSO Client in a standard realm". You will have to fill in a bunch of information and send an email to our team (see details in the issue template).
 
-## Meet the Pathfinder SSO team
+### Meet the Pathfinder SSO team
 The Pathfinder SSO team will book a meeting with your product owner to make sure we are all on the same page. 
 
-## Receive client details
+### Receive client details
 The Pathfinder SSO team will provision your DEV, TEST, and PROD clients. You will be provided the client name and secret for each environment via a secure channel. (Note: for clients requiring BCeID integration, DEV and TEST clients will be provisioned right away and the PROD client will be provisioned upon approval from the IDIM team).
 
-## Get approval from IDIM for BCeID (if applicable)
+### Get approval from IDIM for BCeID (if applicable)
 For teams requesting access to BCeID, there is an approval process. The IDIM team will review this information in your request and will be in touch with you at the email provided. When the approval process is complete, the Pathfinder SSO team will provide the client name and secret for the PROD client via a secure channel.
 
 ## Start using your OIDC client configuration
