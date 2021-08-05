@@ -25,7 +25,7 @@ This can potentially bring down the shared service for all clients. This was the
 ### Do Not Load Test in Production
 Please let the SSO team in advance when you want to do load testing in DEV and TEST so we can plan ahead and coordinate with other teams. These are shared environments that many teams are actively using. A failed load test can affect many other teams.
 
-### Do Protect the Client Secret
+### Do Protect the Client Secret (Confidential Client Only)
 It stays on the server. Use OCP *secrets* if you are on OpenShift. Don't put it in your public JavaScript or in your GitHub repository. Don't build it into your Docker image.
 
 ### Do Carefully Manage Your List of Valid Redirect URIs
