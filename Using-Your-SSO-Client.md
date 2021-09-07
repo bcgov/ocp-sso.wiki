@@ -9,7 +9,7 @@ When requesting a new client you can specify whether you want it set up as a *Co
 
 ## Setting Up Your KeyCloak Client
 You will receive a JSON config file for each of your clients. The information in this file can be used to set up your application.
-It is highly recommended to use one of [KeyCloak client adapters](https://www.keycloak.org/docs/latest/securing_apps/) such as the [Node.js Adapter](https://www.keycloak.org/docs/latest/securing_apps/#_nodejs_adapter). 
+You can choose to use one of the [KeyCloak client adapters](https://www.keycloak.org/docs/latest/securing_apps/) such as the [Node.js Adapter](https://www.keycloak.org/docs/latest/securing_apps/#_nodejs_adapter). Alternatively, there are some nice examples of different ways to handle the authentication flow "from scratch" over at our [Example App Repository](https://github.com/bcgov/cognito_example_client_app). Ignore the fact that it has "cognito" in the name -- the code is all straight OIDC compliant.
 
 If you are using Python, an adapter that has been developed by our own community is available and being used by multiple server-side components is [Flask JWT OIDC](https://github.com/thorwolpert/flask-jwt-oidc). *Note: please stay away from [Flask-OIDC](https://flask-oidc.readthedocs.io/en/latest/) as it has caused problems on the platform in the past.*
 
