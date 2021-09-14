@@ -2,7 +2,7 @@
 1. [Using Your SSO Client](#usingSSO)
 2. [Technical Details](#techdetails)
 3. [Setup your Keycloak client](#setupKeycloak)
-4. [Do's and Don'ts](#dosdonts)
+4. [Do's and Don'ts](#dosdonts)\
 &nbsp;&nbsp;[Do Not Call the KeyCloak API on Every Request](#dosdonts1)\
 &nbsp;&nbsp;[Do Not Load Test in Production](#dosdonts2)\
 &nbsp;&nbsp;[Do Protect the Client Secret (Confidential Client Only)](#dosdonts3)\
