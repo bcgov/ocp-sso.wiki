@@ -1,0 +1,9 @@
+[Rocketchat SSO Community](https://chat.developer.gov.bc.ca/channel/sso)\
+Email Pathfinder SSO Team bcgov.sso@gov.bc.ca \
+Create a New DevOps GitHub Issue \
+&nbsp;&nbsp;To make a configuration change to an existing Pathfinder SSO configuration or to ask for help [Pathfinder SSO Generic Request](https://github.com/BCDevOps/devops-requests/issues/new?assignees=jlangy%2C+junminahn%2C+arcshiftsolutions%2C+zsamji%2C+nvunnamm%2C+ConradBoydElliottGustafson&labels=keycloak-realm%2C+pending%2C+sso%2C+standard+realm%2C+configuration&template=keycloak_configuration_change.md&title=) \
+&nbsp;&nbsp;To delete a set of Pathfinder SSO Realms.[Request for delete a Pathfinder SSO Realm](https://github.com/BCDevOps/devops-requests/issues/new?assignees=jlangy%2C+junminahn%2C+arcshiftsolutions%2C+zsamji%2C+nvunnamm%2C+ConradBoydElliottGustafson&labels=keycloak-realm%2C+pending%2C+sso&template=keycloak_realm_removal.md&title=) \
+&nbsp;&nbsp;To create a set of Pathfinder SSO clients (in KeyCloak DEV, TEST, PROD).
+[Request for an Pathfinder SSO Client in a standard realm](https://github.com/BCDevOps/devops-requests/issues/new?assignees=jlangy%2C+junminahn%2C+arcshiftsolutions%2C+zsamji%2C+nvunnamm%2C+ConradBoydElliottGustafson&labels=keycloak-client%2C+pending%2C+sso%2C+BCeID&template=keycloak_standard_client_request.md&title=) \
+&nbsp;&nbsp;To remove an IDIR or BCeID user when username update causes conflicts
+[Request to remove a duplicate user from Keycloak](https://github.com/BCDevOps/devops-requests/issues/new?assignees=jlangy%2C+junminahn%2C+arcshiftsolutions%2C+zsamji%2C+nvunnamm%2C+ConradBoydElliottGustafson&labels=keycloak-user%2C+sso&template=keycloak_user_removal_request.md&title=) 
