@@ -1,8 +1,13 @@
-# Overview for Customers
+1. [Overview](#overview)
+2. [Why Pathfinder SSO](#whypositive)
+3. [Why Not Pathfinder SSO](#whynot)
+4. [What's Changed](#changed)
+
+# Overview for Customers <a name="overview"></a>
 
 If you are intending to use the Pathfinder SSO service in order to provide authentication for your application, the User Guide is for you. You are on the first page.
 
-## Why Pathfinder SSO?
+## Why Pathfinder SSO? <a name="whypositive"></a>
 
 The Pathfinder SSO service (also known as "KeyCloak" or "RedHat SSO"). Provides a simple way for application development teams to set up login functionality for their app from approved identity providers over a standard, secure protocol.
 
@@ -20,7 +25,7 @@ It is totally possible for your application to integrate with any or all of the 
 - **OIDC protocol.** Where certain identity providers (BCeID in particular) support SAML protocol when used directly, Pathfinder SSO brokers the SAML connection and lets you use OIDC instead. OIDC is more common and simpler to set up in modern programming stacks.
 - **Session Management.** Some identity providers don't offer advanced session management capabilities. 
 
-## Why **NOT** Pathfinder SSO?
+## Why **NOT** Pathfinder SSO? <a name="whynot"></a>
 
 It is technically possible to integrate directly with the various identity providers instead of using OCP-SSO. Architectural reasons for direct integration include:
 
@@ -29,7 +34,7 @@ It is technically possible to integrate directly with the various identity provi
 - **Unique Configuration Needs.** New customers no longer receive a dedicated realm where they can experiment and invent on top of the platform (see "What's Changed" below). 
 - **BC Services Card Integration Requirements.** Because of the high-security nature of the BC Services Card identity and the private information that is available in the context of a login, BCSC is not allowed to be shared between applications. In a dedicated realm the BCSC integration, once approved and configured by IDIM, can be set up. Since we are not offering dedicated realms at this time, teams that need to integrate with BCSC will need to find another solution (see [BC Services Card Integration](https://github.com/bcgov/ocp-sso/wiki/BC-Service-Card-Integration) for useful advice). 
 
-## What's Changed?
+## What's Changed?  <a name="changed"></a>
 
 As of 2021, the Pathfinder SSO service has changed it's service offering. Existing customers will not be affected, but new customers will experience a different service offering.
 
