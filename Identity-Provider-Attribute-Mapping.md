@@ -12,6 +12,7 @@ Attribute mapping for IDIR and BCeID:
 Additional Attributes available with standard Business BCeID
 
 | KeyCloak                          |
+|---                                |
 | bceid_business_name               |
 | bceid_business_guid               |
 
