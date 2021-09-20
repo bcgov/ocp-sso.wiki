@@ -9,6 +9,12 @@ Attribute mapping for IDIR and BCeID:
 | givenName       | firstName       | firstName                         |
 | sn              | lastName        | lastName                          |
 
+Additional Attributes available with standard Business BCeID
+
+| KeyCloak                          |
+| bceid_business_name               |
+| bceid_business_guid               |
+
 
 * User's `First Name` and `Last Name` are NOT available for BCeID users.
 * Developers should ONLY use the attributes in the `KeyCloak` column.
