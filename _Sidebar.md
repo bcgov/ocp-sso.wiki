@@ -1,4 +1,4 @@
-# User Guide
+# Home
 
 - [Overview for Customers](https://github.com/bcgov/ocp-sso/wiki)
 - [SSO Onboarding](https://github.com/bcgov/ocp-sso/wiki/SSO-Onboarding)
