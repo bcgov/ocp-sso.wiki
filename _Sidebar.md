@@ -7,7 +7,6 @@
 - [Identity Provider Attribute Mapping](https://github.com/bcgov/ocp-sso/wiki/Identity-Provider-Attribute-Mapping)
 - [Handling Authorization](https://github.com/bcgov/ocp-sso/wiki/Handling-Authorization)
 - [Useful References](https://github.com/bcgov/ocp-sso/wiki/Useful-References)
-- [Additional Help](https://github.com/bcgov/ocp-sso/wiki/Additional-Help)
 
 # Request links
 - [Pathfinder SSO Generic Request](https://github.com/BCDevOps/devops-requests/issues/new?) To make a configuration change to an existing Pathfinder SSO configuration or to ask for help 
@@ -17,4 +16,5 @@
 
 [![Semantic description of image](https://user-images.githubusercontent.com/87393930/133819035-4d0444b7-f962-4370-93b5-ac6201a05d0f.png)][2]
 
-[2]:https://github.com/jlangy/wiki-playground/wiki/GET-HELP-AND-ADVICE
+[2]:https://github.com/bcgov/ocp-sso/wiki/Additional-Help
+
