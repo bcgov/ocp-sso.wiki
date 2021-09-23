@@ -8,3 +8,13 @@
 - [Handling Authorization](https://github.com/bcgov/ocp-sso/wiki/Handling-Authorization)
 - [Useful References](https://github.com/bcgov/ocp-sso/wiki/Useful-References)
 - [Additional Help](https://github.com/bcgov/ocp-sso/wiki/Additional-Help)
+
+# Request links
+- [Pathfinder SSO Generic Request](https://github.com/BCDevOps/devops-requests/issues/new?) To make a configuration change to an existing Pathfinder SSO configuration or to ask for help 
+- [Request for delete a Pathfinder SSO Realm](https://github.com/BCDevOps/devops-requests/issues/new?assignees=jlangy%2C+junminahn%2C+arcshiftsolutions%2C+zsamji%2C+nvunnamm%2C+ConradBoydElliottGustafson&labels=keycloak-realm%2C+pending%2C+sso&template=keycloak_realm_removal.md&title=)-To delete a set of Pathfinder SSO Realms 
+- [Request for an Pathfinder SSO Client in a standard realm](https://github.com/BCDevOps/devops-requests/issues/new?assignees=jlangy%2C+junminahn%2C+arcshiftsolutions%2C+zsamji%2C+nvunnamm%2C+ConradBoydElliottGustafson&labels=keycloak-client%2C+pending%2C+sso%2C+BCeID&template=keycloak_standard_client_request.md&title=) - To create a set of Pathfinder SSO clients (in KeyCloak DEV, TEST, PROD) 
+- [Request to remove a duplicate user from Keycloak](https://github.com/BCDevOps/devops-requests/issues/new?assignees=jlangy%2C+junminahn%2C+arcshiftsolutions%2C+zsamji%2C+nvunnamm%2C+ConradBoydElliottGustafson&labels=keycloak-user%2C+sso&template=keycloak_user_removal_request.md&title=)-To remove an IDIR or BCeID user when username update causes conflicts
+
+[![Semantic description of image](https://user-images.githubusercontent.com/87393930/133819035-4d0444b7-f962-4370-93b5-ac6201a05d0f.png)][2]
+
+[2]:https://github.com/jlangy/wiki-playground/wiki/GET-HELP-AND-ADVICE
