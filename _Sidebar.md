@@ -1,6 +1,6 @@
 # Getting Stared
 
-- [Home](https://github.com/bcgov/ocp-sso/wiki/SSO-Pathfinder-Knowledge-Base)
+- [Home](https://github.com/bcgov/ocp-sso/wiki)
 - [SSO Onboarding](https://github.com/bcgov/ocp-sso/wiki/SSO-Onboarding)
 - [Using Your SSO Client](https://github.com/bcgov/ocp-sso/wiki/Using-Your-SSO-Client)
 - [BC Services Card Integration](https://github.com/bcgov/ocp-sso/wiki/BC-Service-Card-Integration)
