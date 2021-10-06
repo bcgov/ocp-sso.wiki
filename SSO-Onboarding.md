@@ -30,9 +30,10 @@ The IDIM team will review this information in your request and will be in touch 
 <summary><b>START USING OIDC CLIENT CONFIGURATION</b></summary>
 <br>
 
-Once you have your client details, you can configure your application to use the service for your application login. For helpful advice on integration see [Using Your SSO Client](https://github.com/bcgov/ocp-sso/wiki/Using-Your-SSO-Client)
+Once you have your client details, you can configure your application to use the service for your application login. For helpful advice on integration see [Using Your SSO Client](https://github.com/bcgov/ocp-sso/wiki/Using-Your-SSO-Client) or **if you are eager**, check out our [sample application for keycloak](https://github.com/bcgov/keycloak-example-apps)
 </details>
 <br>
+
 <br>
 
 ![Group 1491](https://user-images.githubusercontent.com/87393930/134225781-e899275c-781e-4979-8884-03ebb4fc7f51.png)
