@@ -26,11 +26,10 @@ Identity providers are directories of user accounts with details about those use
 - **BCSC (BC Services Card)**	The BC Services Card provides access to government services for B.C. residents [reference](https://www2.gov.bc.ca/gov/content/governments/government-id/bc-services-card/log-in-with-card)
 
 
-# What is Authentication
+# Authentication vs Authorization
 
-A useful flow of Authentication where an Identity Provider (IDP) gives the client who you are (proof) but never what you can do (Authorization).
-Notes:
-1. Don't be fooled by the name of the flow authorization-code-flow as the explanation it’s strictly related to authentication; the authorization part comes with the implementation of the flow.
-2. A client can choose to add authorization in the token if you like. Otherwise, it just provides attributes (claims) which identify the user.
+Authentication is the process of verifying who someone is, whereas authorization is the process of verifying what specific applications, files, and data a user has access to.
+
+Pathfinder SSO provides authentication only at this time. Teams will need to provide their own authorization means if they leverage the service.
 
 [Authorization Code Flow](https://auth0.com/docs/authorization/flows/authorization-code-flow)
