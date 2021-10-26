@@ -3,7 +3,7 @@ Keycloak is an open source Identity and Access Management solution aimed at mode
 
 In BC Government, the Pathfinder SSO Keycloak server acts as an OIDC based Identity Provider, mediating with an enterprise user directory or 3rd-party SSO providers for identity information and applications via standards-based tokens and identity assertions.
 
-<img src="https://user-images.githubusercontent.com/56739669/138940123-9734eab9-cb4f-4eb9-8c7e-69e127013f6d.jpg" width="65%" height="50%">
+<img src="https://user-images.githubusercontent.com/56739669/138940123-9734eab9-cb4f-4eb9-8c7e-69e127013f6d.jpg" >
 
 
 ## As a digital delivery team, what do i need to know about Keycloak?
@@ -20,9 +20,9 @@ New customers will now be added to one of the specially configured standard real
 
 # What are identity providers, and which are available to BC Government?
 Identity providers are directories of user accounts with details about those users, called attributes. The ones availbe to Pathfinder SSO Clients are:
-IDIR	IDIR accounts are given to individuals who work for the B.C. government. Each account has an IDIR username and password for logging in. [reference](https://www2.gov.bc.ca/gov/content/governments/services-for-government/information-management-technology/identity-and-authentication-services/login-best-practices/language-consistency)
-BCeID	 BCeID Accounts enable people to access government services using a single identifier and password.[reference](https://www2.gov.bc.ca/gov/content/governments/services-for-government/information-management-technology/identity-and-authentication-services/bceid-authentication-service)
-BCSC (BC Services Card)	 he BC Services Card provides access to government services for B.C. residents [reference](https://www2.gov.bc.ca/gov/content/governments/government-id/bc-services-card/log-in-with-card)
+- **IDIR** IDIR accounts are given to individuals who work for the B.C. government. Each account has an IDIR username and password for logging in. [reference](https://www2.gov.bc.ca/gov/content/governments/services-for-government/information-management-technology/identity-and-authentication-services/login-best-practices/language-consistency)
+- **BCeID** BCeID Accounts enable people to access government services using a single identifier and password.[reference](https://www2.gov.bc.ca/gov/content/governments/services-for-government/information-management-technology/identity-and-authentication-services/bceid-authentication-service)
+- **BCSC (BC Services Card)**	The BC Services Card provides access to government services for B.C. residents [reference](https://www2.gov.bc.ca/gov/content/governments/government-id/bc-services-card/log-in-with-card)
 
 
 # What is Authentication
