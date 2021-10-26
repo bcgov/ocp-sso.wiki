@@ -16,6 +16,7 @@ BC Pathfinder SSO Clients are configured to be part of a Standard Realm where ce
 The KeyCloak product was not designed to handle an unlimited number of realms and we managed to find the limit (unfortunately!).
 
 New customers will now be added to one of the specially configured standard realms to help us continue to offer this great common component.
+
 <img src="https://user-images.githubusercontent.com/56739669/138940137-b8f939e2-3d8b-4083-b492-b96e219153c2.png" width="65%" height="50%">
 
 # What are identity providers, and which are available to BC Government?
