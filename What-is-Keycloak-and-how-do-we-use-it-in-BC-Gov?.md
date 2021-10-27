@@ -32,4 +32,4 @@ Authentication is the process of verifying who someone is, whereas authorization
 
 Pathfinder SSO provides authentication only at this time. Teams will need to provide their own authorization means if they leverage the service.
 
-[Authorization Code Flow](https://auth0.com/docs/authorization/flows/authorization-code-flow)
+For further detail on the OAuth2 flow being used for clients in the standard realm, please see the [Authorization Code Flow](https://auth0.com/docs/authorization/flows/authorization-code-flow). 
