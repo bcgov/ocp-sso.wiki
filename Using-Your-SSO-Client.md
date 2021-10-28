@@ -5,29 +5,40 @@ If you want to point other instances of your application to your clients (such a
 --------------------
 
 <details>
-<summary><b>Technical Details</b></summary>
+<summary><b><a href="#tech_details">Technical Details</a></b></summary>
+
 <br>
 
 All clients of Pathfinder SSO will use *Authorization Code Flow*. This is the modern, recommended OIDC setup for web applications and mobile applications.
-When requesting a new client you can specify whether you want it set up as a *Confidential* client or you want it set up as a *Public Client with PKCE*.  With a confidential client, the back-end component securely stores an application secret that allows it to communicate with the KeyCloak server to facilitate the OIDC authentication process. A public client with PKCE is slightly less secure because there is no secret, but this configuration is required by some architectures and is supported as well.
+
+When requesting a new client you can specify whether you want it set up as a *Confidential* client or you want it set up as a *Public Client with PKCE*.  
+
+With a confidential client, the back-end component securely stores an application secret that allows it to communicate with the KeyCloak server to facilitate the OIDC authentication process. A public client with PKCE is slightly less secure because there is no secret, but this configuration is required by some architectures and is supported as well.
 
 </details>
 <details>
-<summary><b>Setting Up Your KeyCloak Client</b></summary>
+<summary><b><a href="#setting_client">Setting Up Your KeyCloak Client </a></b></summary>
 <br>
 
-You will receive a JSON config file for each of your clients. The information in this file can be used to set up your application.
-You can choose to use one of the [KeyCloak client adapters](https://www.keycloak.org/docs/latest/securing_apps/) such as the [Node.js Adapter](https://www.keycloak.org/docs/latest/securing_apps/#_nodejs_adapter). Alternatively, there are some nice examples of different ways to handle the authentication flow "from scratch" over at our [Example App Repository](https://github.com/bcgov/cognito_example_client_app). Ignore the fact that it has "cognito" in the name -- the code is all straight OIDC compliant.
+After requesting your integration, you will receive a JSON config file for each of your clients. The information in this file can be used to set up your application.
 
-If you are using Python, an adapter that has been developed by our own community is available and being used by multiple server-side components is [Flask JWT OIDC](https://github.com/thorwolpert/flask-jwt-oidc). *Note: please stay away from [Flask-OIDC](https://flask-oidc.readthedocs.io/en/latest/) as it has caused problems on the platform in the past.*
+You can choose to use one of the [KeyCloak client adapters](https://www.keycloak.org/docs/latest/securing_apps/) such as the [Node.js Adapter](https://www.keycloak.org/docs/latest/securing_apps/#_nodejs_adapter). Alternatively, there are some nice examples of different ways to handle the authentication flow "from scratch" over at our [Example App Repository](https://github.com/bcgov/keycloak-example-apps) -- the code is all straight OIDC compliant.
 
+<!---If you are using Python, an adapter that has been developed by our own community is available and being used by multiple server-side components is [Flask JWT OIDC](https://github.com/thorwolpert/flask-jwt-oidc). *Note: please stay away from [Flask-OIDC](https://flask-oidc.readthedocs.io/en/latest/) as it has caused problems on the platform in the past.*
+-->
+#### A few notes on security </a>
 The KeyCloak adapter for a Confidential client is configured in your **server-side component** because it requires a client ID and client secret that must be kept securely on the server and never provided to the user's browser. You can specify in your application logic which routes are secure and which are not. Use the adapter for this unless you really want to code your own OIDC logic. Your secure routes should invoke the adapter on each request to make sure the user is authenticated.
 
 If you have an insecure "Home" page, the URI to load that page should not be secured and should not invoke authentication. If you create a "Login" button that makes an http request to a secure resource, that should kick off an authentication process. Any non-public API calls to your server-side component should be secured with the KeyCloak adapter.
 
+#### A note on redirect URIs </a>
+You can use any valid URI for your redirect URIs. At least one redirect URI is required for each or DEV, TEST and PROD. If you don't know the redirect URI for one or more of these environments, you may provide any valid URI for now and change it later. We suggest something like 'http://localhost:1000'
+
+
+
 </details>
 <details>
-<summary><b>Dos and Don'ts</b></summary>
+<summary><b><a href="#dosdonts">Dos and Don'ts</a></b></summary>
 <br>
 
 #### Do Not Call the KeyCloak API on Every Request  <a name="dosdonts1"></a>
