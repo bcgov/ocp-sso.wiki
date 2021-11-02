@@ -5,11 +5,13 @@ If you want to point other instances of your application to your clients (such a
 --------------------
 
 <details>
-<summary><b><a href="#tech_details">Technical Details</a></b></summary>
+<summary><b>Technical Details</b></summary>
 
-<br>
+##### OIDC Setup and Keycloak's Authentication Flow
 
 All clients of Pathfinder SSO will use *Authorization Code Flow*. This is the modern, recommended OIDC setup for web applications and mobile applications.
+
+##### Confidential vs Private Client
 
 When requesting a new client you can specify whether you want it set up as a *Confidential* client or you want it set up as a *Public Client with PKCE*.  
 
@@ -17,8 +19,9 @@ With a confidential client, the back-end component securely stores an applicatio
 
 </details>
 <details>
-<summary><b><a href="#setting_client">Setting Up Your KeyCloak Client </a></b></summary>
-<br>
+<summary><b>Setting Up Your KeyCloak Client</b></summary>
+
+##### After you receive JSON config file
 
 After requesting your integration, you will receive a JSON config file for each of your clients. The information in this file can be used to set up your application.
 
@@ -38,8 +41,8 @@ You can use any valid URI for your redirect URIs. At least one redirect URI is r
 
 </details>
 <details>
-<summary><b><a href="#dosdonts">Dos and Don'ts</a></b></summary>
-<br>
+<summary><b>Dos and Don'ts</b></summary>
+
 
 #### Do Not Call the KeyCloak API on Every Request  <a name="dosdonts1"></a>
 This can potentially bring down the shared service for all clients. This was the issue we saw with [Flask-OIDC](https://flask-oidc.readthedocs.io/en/latest/) with some teams. The adapter was making a call to the [Token Introspection Endpoint](https://www.oauth.com/oauth2-servers/token-introspection-endpoint/) with every request and it was a high-volume service. Most adapters don't do this as the token information is available within the token itself, but this one adapter seems to have a defect. 
