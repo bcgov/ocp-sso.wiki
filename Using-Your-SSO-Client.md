@@ -29,12 +29,12 @@ You can choose to use one of the [KeyCloak client adapters](https://www.keycloak
 
 <!---If you are using Python, an adapter that has been developed by our own community is available and being used by multiple server-side components is [Flask JWT OIDC](https://github.com/thorwolpert/flask-jwt-oidc). *Note: please stay away from [Flask-OIDC](https://flask-oidc.readthedocs.io/en/latest/) as it has caused problems on the platform in the past.*
 -->
-#### A few notes on security </a>
+#### A few notes on security 
 The KeyCloak adapter for a Confidential client is configured in your **server-side component** because it requires a client ID and client secret that must be kept securely on the server and never provided to the user's browser. You can specify in your application logic which routes are secure and which are not. Use the adapter for this unless you really want to code your own OIDC logic. Your secure routes should invoke the adapter on each request to make sure the user is authenticated.
 
 If you have an insecure "Home" page, the URI to load that page should not be secured and should not invoke authentication. If you create a "Login" button that makes an http request to a secure resource, that should kick off an authentication process. Any non-public API calls to your server-side component should be secured with the KeyCloak adapter.
 
-#### A note on redirect URIs </a>
+#### A note on redirect URIs 
 You can use any valid URI for your redirect URIs. At least one redirect URI is required for each or DEV, TEST and PROD. If you don't know the redirect URI for one or more of these environments, you may provide any valid URI for now and change it later. We suggest something like 'http://localhost:1000'
 
 
