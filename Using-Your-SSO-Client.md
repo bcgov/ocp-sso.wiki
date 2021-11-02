@@ -5,7 +5,7 @@ If you want to point other instances of your application to your clients (such a
 --------------------
 
 <details>
-<summary><b>Technical Details</b></summary>
+<summary><b>Technical Details</b>(click to expand)</summary>
 
 ##### OIDC Setup and Keycloak's Authentication Flow
 
@@ -20,7 +20,7 @@ With a confidential client, the back-end component securely stores an applicatio
 </details>
 
 <details>
-<summary><b>Setting Up Your KeyCloak Client</b></summary>
+<summary><b>Setting Up Your KeyCloak Client</b>(click to expand)</summary>
 
 ##### After you receive JSON config file
 
@@ -44,7 +44,7 @@ You can use any valid URI for your redirect URIs. At least one redirect URI is r
 </details>
 
 <details>
-<summary><b>Dos and Don'ts</b></summary>
+<summary><b>Dos and Don'ts</b>(click to expand)</summary>
 
 
 #### Do Not Call the KeyCloak API on Every Request  <a name="dosdonts1"></a>
