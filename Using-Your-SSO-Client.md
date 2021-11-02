@@ -35,7 +35,8 @@ The KeyCloak adapter for a Confidential client is configured in your **server-si
 
 If you have an insecure "Home" page, the URI to load that page should not be secured and should not invoke authentication. If you create a "Login" button that makes an http request to a secure resource, that should kick off an authentication process. Any non-public API calls to your server-side component should be secured with the KeyCloak adapter.
 
-#### A note on redirect URIs 
+####  [A note on redirect URIs](#redirects-help)
+
 You can use any valid URI for your redirect URIs. At least one redirect URI is required for each or DEV, TEST and PROD. If you don't know the redirect URI for one or more of these environments, you may provide any valid URI for now and change it later. We suggest something like 'http://localhost:1000'
 
 
