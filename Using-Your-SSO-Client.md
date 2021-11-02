@@ -18,6 +18,7 @@ When requesting a new client you can specify whether you want it set up as a *Co
 With a confidential client, the back-end component securely stores an application secret that allows it to communicate with the KeyCloak server to facilitate the OIDC authentication process. A public client with PKCE is slightly less secure because there is no secret, but this configuration is required by some architectures and is supported as well.
 
 </details>
+
 <details>
 <summary><b>Setting Up Your KeyCloak Client</b></summary>
 
@@ -40,6 +41,7 @@ You can use any valid URI for your redirect URIs. At least one redirect URI is r
 
 
 </details>
+
 <details>
 <summary><b>Dos and Don'ts</b></summary>
 
@@ -75,6 +77,7 @@ In the standard realms that support BCeID there are multiple IDPs (both BCeID an
 If for some reason you want to make sure that your users do NOT have a single sign-on experience, you can force them to re-authenticate according to the OIDC spec at: [3.1.2.3.  Authorization Server Authenticates End-User](https://openid.net/specs/openid-connect-core-1_0.html#Authenticates).
 
 </details>
+
 
 <p align="center">
   <img width="300" height="300" src="https://user-images.githubusercontent.com/87393930/133833777-8b99fa68-4893-4d72-b5ed-32c8e8692e7d.png">
