@@ -3,6 +3,7 @@
 - [Home](https://github.com/bcgov/ocp-sso/wiki)
 - [SSO Onboarding](https://github.com/bcgov/ocp-sso/wiki/SSO-Onboarding)
 - [Using Your SSO Client](https://github.com/bcgov/ocp-sso/wiki/Using-Your-SSO-Client)
+- [What is Keycloak @ BC Government](https://github.com/bcgov/ocp-sso/wiki/What-is-Keycloak-and-how-it's-used-@-BC-Gov%3F)
 - [BC Services Card Integration](https://github.com/bcgov/ocp-sso/wiki/BC-Service-Card-Integration)
 - [Identity Provider Attribute Mapping](https://github.com/bcgov/ocp-sso/wiki/Identity-Provider-Attribute-Mapping)
 - [Handling Authorization](https://github.com/bcgov/ocp-sso/wiki/Handling-Authorization)
