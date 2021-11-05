@@ -1,4 +1,4 @@
-### Current Version: 7.4.4.GA
+### Current Version: 7.4.9.GA
 
 For Red Hat SSO & Keycloak version information, please see this link: https://access.redhat.com/articles/2342881
 
