@@ -8,6 +8,8 @@
 - [Identity Provider Attribute Mapping](https://github.com/bcgov/ocp-sso/wiki/Identity-Provider-Attribute-Mapping)
 - [Handling Authorization](https://github.com/bcgov/ocp-sso/wiki/Handling-Authorization)
 - [Useful References](https://github.com/bcgov/ocp-sso/wiki/Useful-References)
+- [Developer Guide](https://github.com/bcgov/sso-requests/blob/dev/docs/developer-guide.md)
+
 
 # Request links
 - [Pathfinder SSO Generic Request](https://github.com/BCDevOps/devops-requests/issues/new?assignees=jlangy%2C+junminahn%2C+arcshiftsolutions%2C+zsamji%2C+ConradBoydElliottGustafson&labels=sso-client-q%26a%2C+pending%2C+sso%2C+standard+realm%2C+configuration&template=keycloak_configuration_change.md&title=) To make a configuration change to an existing Pathfinder SSO configuration or to ask for help 
