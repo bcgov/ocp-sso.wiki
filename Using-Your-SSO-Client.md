@@ -5,7 +5,7 @@ If you want to point other instances of your application to your clients (such a
 --------------------
 
 <details open>
-<summary><b>Technical Details</b>(click to expand)</summary>
+<summary><h2>Technical Details</h2>(click to expand)</summary>
 
 ##### OIDC Setup and Keycloak's Authentication Flow
 
