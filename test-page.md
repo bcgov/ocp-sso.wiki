@@ -10,6 +10,7 @@ If you want to point other instances of your application to your clients (such a
  - [Setting Up Your KeyCloak Client](#setting-up-your-keycloak-client)
  - [Dos and Don'ts](#dos-and-donts)
 
+--------------------
 
 ### Technical Details
 
