@@ -2,10 +2,26 @@
 You will have a Pathfinder SSO client in each of the DEV, TEST and PROD servers. Assuming you have a DEV, TEST, and PROD environments for your application, this should give you the decoupling you need to set up each environment up with its own login context. For IDIR and GitHub, your users will use "real" credentials in all three environments. For BCeID, the DEV and TEST environments will point to the "TEST" BCeID context, so "real" BCeID credentials will not work there.
 If you want to point other instances of your application to your clients (such as ephemeral instances that are spun up for pull request validation or something), feel free to use DEV and TEST (but you will have to have valid redirect URIs configured for those instances).
 
+## Table of Contents
+- [Technical Details](#technical-details)
+    - [OIDC Setup and Keycloak's Authentication Flow](#oidc-setup-and-keycloaks-authentication-flow)
+    - [Confidential vs Private Client](#confidential-vs-private-client)
+- [Setting Up Your KeyCloak Client](#setting-up-your-keycloak-client)
+    - [After you receive JSON config file](#after-you-receive-json-config-file)
+    - [A few notes on security ](#a-few-notes-on-security)
+    - [A note on redirect URIs](#a-note-on-redirect-ur-is)
+- [Dos and Don'ts](#dos-and-donts)
+    - [Do Not Call the KeyCloak API on Every Request](#do-not-call-the-key-cloak-api-on-every-request)
+    - [Do Not Load Test in Production](#do-not-load-test-in-production)
+    - [Do Protect the Client Secret (Confidential Client Only)](#do-protect-the-client-secret-confidential-client-only)
+    - [Do Carefully Manage Your List of Valid Redirect URIs](#do-carefully-manage-your-list-of-valid-redirect-ur-is)
+    - [Do Skip the KeyCloak Login Page](#do-skip-the-key-cloak-login-page)
+- [Do Validate the IDP in the JWT](#do-validate-the-idp-in-the-jwt)
+
+
 --------------------
 
-<details>
-<summary><b>Technical Details</b>(click to expand)</summary>
+### Technical Details
 
 ##### OIDC Setup and Keycloak's Authentication Flow
 
@@ -17,10 +33,7 @@ When requesting a new client you can specify whether you want it set up as a *Co
 
 With a confidential client, the back-end component securely stores an application secret that allows it to communicate with the KeyCloak server to facilitate the OIDC authentication process. A public client with PKCE is slightly less secure because there is no secret, but this configuration is required by some architectures and is supported as well.
 
-</details>
-
-<details>
-<summary><b>Setting Up Your KeyCloak Client</b>(click to expand)</summary>
+### Setting Up Your KeyCloak Client
 
 ##### After you receive JSON config file
 
@@ -40,12 +53,7 @@ If you have an insecure "Home" page, the URI to load that page should not be sec
 You can use any valid URI for your redirect URIs. At least one redirect URI is required for each or DEV, TEST and PROD. If you don't know the redirect URI for one or more of these environments, you may provide any valid URI for now and change it later. We suggest something like 'http://localhost:1000'
 
 
-
-</details>
-
-<details>
-<summary><b>Dos and Don'ts</b>(click to expand)</summary>
-
+### Dos and Don'ts
 
 #### Do Not Call the KeyCloak API on Every Request  <a name="dosdonts1"></a>
 This can potentially bring down the shared service for all clients. This was the issue we saw with [Flask-OIDC](https://flask-oidc.readthedocs.io/en/latest/) with some teams. The adapter was making a call to the [Token Introspection Endpoint](https://www.oauth.com/oauth2-servers/token-introspection-endpoint/) with every request and it was a high-volume service. Most adapters don't do this as the token information is available within the token itself, but this one adapter seems to have a defect. 
@@ -76,8 +84,6 @@ Because there are multiple IDPs available to your client in the standard realm, 
 In the standard realms that support BCeID there are multiple IDPs (both BCeID and IDIR) and it is theoretically possible for a user to change the IDP hint (see above) maliciously using scripting or other techniques. Additionally, a user that is signed into another application that shares the same realm will get single sign-on with your app, so if you want to enforce a particular IDP, that's another good reason to validate the IDP that they used to sign in. It's up to you and your business logic requirements to make sure that your users have a good user experience and that you don't leave any room for unintended login flows.
 
 If for some reason you want to make sure that your users do NOT have a single sign-on experience, you can force them to re-authenticate according to the OIDC spec at: [3.1.2.3.  Authorization Server Authenticates End-User](https://openid.net/specs/openid-connect-core-1_0.html#Authenticates).
-
-</details>
 
 
 <p align="center">
