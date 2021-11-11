@@ -14,7 +14,7 @@ If you want to point other instances of your application to your clients (such a
     - [Do Not Call the KeyCloak API on Every Request](#do-not-call-the-keycloak-api-on-every-request)
     - [Do Not Load Test in Production](#do-not-load-test-in-production)
     - [Do Protect the Client Secret (Confidential Client Only)](#do-protect-the-client-secret-confidential-client-only)
-    - [Do Carefully Manage Your List of Valid Redirect URIs](#do-carefully-manage-your-list-of-valid-redirect-ur-is)
+    - [Do Carefully Manage Your List of Valid Redirect URIs](#do-carefully-manage-your-list-of-valid-redirect-uris)
     - [Do Skip the KeyCloak Login Page](#do-skip-the-key-cloak-login-page)
 - [Do Validate the IDP in the JWT](#do-validate-the-idp-in-the-jwt)
 
