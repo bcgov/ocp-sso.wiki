@@ -7,7 +7,7 @@ If you want to point other instances of your application to your clients (such a
 - [Technical Details](#technical-details)
   - [OIDC Setup and Keycloak's Authentication Flow](#oidc-setup-and-keycloaks-authentication-flow)
   - [Confidential vs Private Client](#confidential-vs-private-client)
-- [Setting Up your Redirect URIs](#setting-up-your-keycloak-client)
+- [Setting Up your Redirect URIs](#setting-up-your-redirect-uris)
   - [Specifying redirect uris are important](#specifying-redirect-uris-are-important)
   - [Valid Redirect URIs](#valid-redirect-uris)
 - [Setting Up your Keycloak Client](#setting-up-your-keycloak-client)
