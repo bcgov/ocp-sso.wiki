@@ -8,14 +8,14 @@ If you want to point other instances of your application to your clients (such a
   - [OIDC Setup and Keycloak's Authentication Flow](#oidc-setup-and-keycloaks-authentication-flow)
   - [Confidential vs Private Client](#confidential-vs-private-client)
 - [Setting Up your Redirect URIs](#setting-up-your-keycloak-client)
-  - [Specifying redirect uris are important](#a-few-notes-on-security)
-  - [Valid Redirect URIs](#a-note-on-redirect-uris)
+  - [Specifying redirect uris are important](#specifying-redirect-uris-are-important)
+  - [Valid Redirect URIs](#valid-redirect-uris)
 - [Setting Up your Keycloak Client](#setting-up-your-keycloak-client)
-  - [Installation JSON](#a-few-notes-on-security)
-  - [Connecting to Keycloak using an adapter](#a-note-on-redirect-uris)
-  - [Connecting without an adapter](#a-note-on-redirect-uris)
-  - [Specifing an IDP to bypass the Keycloak login page](#a-note-on-redirect-uris)
-  - [A few notes on security](#a-note-on-redirect-uris)
+  - [Installation JSON](#installation-json)
+  - [Connecting to Keycloak using an adapter](#connecting-to-keycloak-using-an-adapter)
+  - [Connecting without an adapter](#connecting-without-an-adapter)
+  - [Specifing an IDP to bypass the Keycloak login page](#specifing-an-idp-to-bypass-the-keycloak-login-page)
+  - [A few notes on security](#a-few-notes-on-security)
   - [A note on redirect URIs](#a-note-on-redirect-uris)
 - [Dos and Don'ts](#dos-and-donts)
   - [Do Not Call the KeyCloak API on Every Request](#do-not-call-the-keycloak-api-on-every-request)
@@ -119,12 +119,12 @@ It gives you `OpenID Provider Metadata` required for the OpenID connect configra
 
 ```json
 {
-  "issuer": "https://dev.oidc.gov.bc.ca/auth/realms/onestopauth", // Issuer URL
-  "authorization_endpoint": "https://dev.oidc.gov.bc.ca/auth/realms/onestopauth/protocol/openid-connect/auth", // Authorization URL
-  "token_endpoint": "https://dev.oidc.gov.bc.ca/auth/realms/onestopauth/protocol/openid-connect/token", // Token URL
-  "userinfo_endpoint": "https://dev.oidc.gov.bc.ca/auth/realms/onestopauth/protocol/openid-connect/userinfo", // User Info UR
-  "end_session_endpoint": "https://dev.oidc.gov.bc.ca/auth/realms/onestopauth/protocol/openid-connect/logout", // Logout URL
-  "jwks_uri": "https://dev.oidc.gov.bc.ca/auth/realms/onestopauth/protocol/openid-connect/certs", // JSON Web Key Set URL
+  "issuer": "https://<env>.oidc.gov.bc.ca/auth/realms/<realm_name>", // Issuer URL
+  "authorization_endpoint": "https://<env>.oidc.gov.bc.ca/auth/realms/<realm_name>/protocol/openid-connect/auth", // Authorization URL
+  "token_endpoint": "https://<env>.oidc.gov.bc.ca/auth/realms/<realm_name>/protocol/openid-connect/token", // Token URL
+  "userinfo_endpoint": "https://<env>.oidc.gov.bc.ca/auth/realms/<realm_name>/protocol/openid-connect/userinfo", // User Info UR
+  "end_session_endpoint": "https://<env>.oidc.gov.bc.ca/auth/realms/<realm_name>/protocol/openid-connect/logout", // Logout URL
+  "jwks_uri": "https://<env>.oidc.gov.bc.ca/auth/realms/<realm_name>/protocol/openid-connect/certs", // JSON Web Key Set URL
   ...
 }
 ```
