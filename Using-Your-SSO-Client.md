@@ -104,9 +104,9 @@ After having your `Installation JSON`, you can setup your application quickly us
 If you are not using an adapter, you will require some additional information to set up your OpenID connection. Required information
 can be found behind the publicly accessible `provider configuration endpoint` for your environment. These are:
 
-- **Dev**: https://dev.oidc.gov.bc.ca/auth/realms/<realm_name>/.well-known/openid-configuration
-- **Test**: https://test.oidc.gov.bc.ca/auth/realms/<realm_name>/.well-known/openid-configuration
-- **Prod**: https://oidc.gov.bc.ca/auth/realms/<realm_name>/.well-known/openid-configuration
+- **Dev**: `https://dev.oidc.gov.bc.ca/auth/realms/<realm_name>/.well-known/openid-configuration`
+- **Test**: `https://test.oidc.gov.bc.ca/auth/realms/<realm_name>/.well-known/openid-configuration`
+- **Prod**: `https://oidc.gov.bc.ca/auth/realms/<realm_name>/.well-known/openid-configuration`
 
 Where <realm_name> needs to be replaced with the standard realm you are using, one of:
 
