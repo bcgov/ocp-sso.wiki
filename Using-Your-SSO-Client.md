@@ -43,7 +43,7 @@ With a confidential client, the back-end component securely stores an applicatio
 
 #### Specifying redirect URIs are important
 
-It is important to register redirect UIRs as specifically as possible to prevents _bad guys_ from accessing your client and obtaining your users' information.
+It is important to register redirect URIs as specifically as possible to prevents _bad guys_ from accessing your client and obtaining your users' information.
 
 - Please see [here](https://www.keycloak.org/docs/latest/server_admin/index.html#_unspecific-redirect-uris) for more detail.
 
@@ -96,8 +96,8 @@ Once your request has been completed, you will be able to download your installa
 
 After having your `Installation JSON`, you can setup your application quickly using the Keycloak adapters. Keycloak has adapters for a number of languages, including java, javascript and C#. For a list of adapters and instructions on how to connect see [here](https://www.keycloak.org/docs/latest/securing_apps/index.html#openid-connect).
 
-- There are example applications also available to demonstrate integrating with Keycloak [here](https://github.com/bcgov/keycloak-example-apps)
-- Most of cases, it does not require any other information rather than `Installation JSON` using `Keycloak adaptors`.
+- There are example applications available to demonstrate integrating with Keycloak [here](https://github.com/bcgov/keycloak-example-apps)
+- In most cases, it does not require any additional information than the `Installation JSON` you can download.
 
 #### Connecting without an adapter
 
@@ -136,9 +136,9 @@ It gives you `OpenID Provider Metadata` required for the OpenID connect configra
   [here](https://www.keycloak.org/docs/latest/securing_apps/index.html#endpoints) for a full list of endpoints and their descriptions.
 - Please see [here](https://www.keycloak.org/docs/latest/securing_apps/index.html#endpoints) for a other OpenID Connect Libraries.
 
-#### Specifing an IDP to bypass the Keycloak login page
+#### Specifying an IDP to bypass the Keycloak login page
 
-If there are more than one IDPs in the realm, Keycloak server directs your users into Keycloak login page to let them choose an IDP that they want to authenticate with. It is possible to skip the login page or override the default IDP in Keycloak by passing the optional query param" kc_idp_hint".
+If there is more than one IDP in the realm, the Keycloak server directs your users into a login page to let them choose the IDP that they want to authenticate with. It is possible to skip the login page or override the default IDP in Keycloak by passing the optional query param" kc_idp_hint".
 
 - If using an adapter, there is an option for providing `idpHint`, and
 - if not, please specify it in the `Authorization URL` in your code or configuration, i.e. `http://localhost:8080/auth?kc_idp_hint=<idp_name>`
