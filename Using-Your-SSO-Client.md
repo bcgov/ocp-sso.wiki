@@ -52,7 +52,7 @@ It is important to register redirect UIRs as specifically as possible to prevent
 Redirect URI(s) is a required field to enable `standard OpenID Connect redirect based authentication` with authorization code. In terms of OpenID Connect or OAuth2 specifications, this enables support of 'Authorization Code Flow' for this client.
 
 - Wildcards (\*) are commonly used to allow `dynamical redirect URIs` and can be added at the end of a URI only, i.e. http://host.com/*
-- For local dev environment, `localhost` URIs can be used, i.e. http://localhost:3000/\*
+- For local dev environment, `localhost` URIs can be used, i.e. http://localhost:3000/*
 
 ### Setting Up your Keycloak Client
 
