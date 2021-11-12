@@ -141,7 +141,7 @@ It gives you `OpenID Provider Metadata` required for the OpenID connect configra
 If there are more than one IDPs in the realm, Keycloak server directs your users into Keycloak login page to let them choose an IDP that they want to authenticate with. It is possible to skip the login page or override the default IDP in Keycloak by passing the optional query param" kc_idp_hint".
 
 - If using an adapter, there is an option for providing `idpHint`, and
-- if not, please specify it in the `Authorization URL` in your code or configuration, i.e. http://localhost:8080/auth?kc_idp_hint=<idp_name>
+- if not, please specify it in the `Authorization URL` in your code or configuration, i.e. `http://localhost:8080/auth?kc_idp_hint=<idp_name>`
 - Please see [here](https://www.keycloak.org/docs/latest/server_admin/index.html#_client_suggested_idp) for more detail.
 
 #### A few notes on security
