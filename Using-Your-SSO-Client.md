@@ -37,7 +37,10 @@ All clients of Pathfinder SSO will use _Authorization Code Flow_. This is the mo
 
 When requesting a new client you can specify whether you want it set up as a _Confidential_ client or you want it set up as a _Public Client with PKCE_.
 
-With a confidential client, the back-end component securely stores an application secret that allows it to communicate with the KeyCloak server to facilitate the OIDC authentication process. A public client with PKCE is slightly less secure because there is no secret, but this configuration is required by some architectures and is supported as well.
+With a confidential client, the back-end component securely stores an application secret that allows it to communicate with the KeyCloak server to facilitate the OIDC authentication process. A public client with PKCE is slightly less secure because there is no secret, but this configuration is required by some architectures and is supported as well. See the diagram below for use cases where each option is appropriate.
+
+![public-confidential](https://user-images.githubusercontent.com/37274633/142315233-b376b29c-4763-466c-8578-536d8f3a2ee2.png)
+
 
 ### Setting Up your Redirect URIs
 
