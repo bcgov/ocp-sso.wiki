@@ -1,9 +1,9 @@
 # SSO Pathfinder Knowledge Base
 >If you are intending to use the Pathfinder SSO service in order to provide authentication for your application, the SSO Pathfinder Knowledge Base is for you. You are in the right place.
 
-* [WHY PATHFINDER SSO?](#why-pathfinder-sso?)
-* [WHY NOT PATHFINDER SSO?](#why-not-pathfinder-sso?)
-* [WHAT'S CHANGED?](#what's-changed?)
+* [WHY PATHFINDER SSO?](https://github.com/bcgov/ocp-sso/wiki#why-pathfinder-sso)
+* [WHY NOT PATHFINDER SSO?](https://github.com/bcgov/ocp-sso/wiki#why-not-pathfinder-sso)
+* [WHAT'S CHANGED?](https://github.com/bcgov/ocp-sso/wiki#whats-changed)
 
 <p align="center">
   <img width="380" height="300" src="https://user-images.githubusercontent.com/87393930/134059693-3b049537-1f5f-45e4-a31d-f6ab52b0431e.png">
