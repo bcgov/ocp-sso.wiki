@@ -14,7 +14,7 @@ If you want to point other instances of your application to your clients (such a
   - [Installation JSON](#installation-json)
   - [Connecting to Keycloak using an adapter](#connecting-to-keycloak-using-an-adapter)
   - [Connecting without an adapter](#connecting-without-an-adapter)
-  - [Specifing an IDP to bypass the Keycloak login page](#specifing-an-idp-to-bypass-the-keycloak-login-page)
+  - [Specifying an IDP to bypass the Keycloak login page](#specifying-an-idp-to-bypass-the-keycloak-login-page)
   - [A few notes on security](#a-few-notes-on-security)
   - [A note on redirect URIs](#a-note-on-redirect-uris)
 - [Dos and Don'ts](#dos-and-donts)
@@ -146,6 +146,8 @@ If there is more than one IDP in the realm, the Keycloak server directs your use
 - If using an adapter, there is an option for providing `idpHint`, and
 - if not, please specify it in the `Authorization URL` in your code or configuration, i.e. `http://localhost:8080/auth?kc_idp_hint=<idp_name>`
 - Please see [here](https://www.keycloak.org/docs/latest/server_admin/index.html#_client_suggested_idp) for more detail.
+
+If the framework you are using prevents you from being able to pass through the _IDP hint_, please reach out to our team through rocket chat or email to ask about alternative options.
 
 #### A few notes on security
 
