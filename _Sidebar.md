@@ -1,4 +1,4 @@
-# Getting Stared
+# Getting Started
 
 - [Home](https://github.com/bcgov/ocp-sso/wiki)
 - [SSO Onboarding](https://github.com/bcgov/ocp-sso/wiki/SSO-Onboarding)
