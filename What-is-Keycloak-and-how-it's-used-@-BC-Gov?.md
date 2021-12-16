@@ -3,7 +3,7 @@ Keycloak is an open source Identity and Access Management solution aimed at mode
 
 In BC Government, the Pathfinder SSO Keycloak server acts as an OIDC based Identity Provider, mediating with an enterprise user directory or 3rd-party SSO providers for identity information and applications via standards-based tokens and identity assertions.
 
-<img src="https://user-images.githubusercontent.com/56739669/140399894-a47a214c-0044-4e53-b5e1-81226d86c77d.jpg" >
+<img src="https://user-images.githubusercontent.com/56739669/146436802-d9ab5a10-0946-4158-9c72-7943664e433e.jpg" >
 
 
 ## As a digital delivery team, what do i need to know about Keycloak?
