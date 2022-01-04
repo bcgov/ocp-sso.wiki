@@ -58,7 +58,7 @@ If not using the adapter, you can use a custom implementation. This will require
 1. Create a `code_verifier` (cryptographically secure string)
 2. Hash the code verifier with the SHA256 method to create a `code_challenge`
 3. Send the code challenge and code challenge method (S256) as query parameters when redirecting users to the authorization endpoint
-4. When exchanging the received code for an access token, send the initial `code_verifier` to ensure your applicatin initiated the current exchange.
+4. When exchanging the received code for an access token, send the initial `code_verifier` to ensure your application initiated the current exchange.
 
 For an example of a custom PKCE implementation, see [here](https://github.com/bcgov/sso-requests/blob/dev/app/utils/openid.ts#L20) for generating the authentication URL and [here](https://github.com/bcgov/sso-requests/blob/dev/app/utils/openid.ts#L49) for exchanging the received code for an access token.
 
