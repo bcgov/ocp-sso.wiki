@@ -37,10 +37,30 @@ All clients of Pathfinder SSO will use _Authorization Code Flow_. This is the mo
 
 When requesting a new client you can specify whether you want it set up as a _Confidential_ client or you want it set up as a _Public Client with PKCE_.
 
-With a confidential client, the back-end component securely stores an application secret that allows it to communicate with the KeyCloak server to facilitate the OIDC authentication process. A public client with PKCE is slightly less secure because there is no secret, but this configuration is required by some architectures and is supported as well. See the diagram below for use cases where each option is appropriate.
+With a confidential client, the back-end component securely stores an application secret that allows it to communicate with the KeyCloak server to facilitate the OIDC authentication process. A public client is slightly less secure because there is no secret, but this configuration is required by some architectures and is supported as well. Public clients can use PKCE (Proof Key for Code Exchange) as a more secure flow.
+
+PKCE provides dynamic client secrets, meaning your app’s client secrets can stay secret (even without a back end for your app). PKCE is better and more secure than the implicit flow (AKA the “token flow”). If you’re using the implicit flow, then you should switch to PKCE. If you use an implicit flow to authorize your Dropbox app, then PKCE is a better, more secure replacement, and you should no longer use implicit flow.
+
+See the diagram below for use cases where each option is appropriate.
 
 ![public-confidential](https://user-images.githubusercontent.com/37274633/142315233-b376b29c-4763-466c-8578-536d8f3a2ee2.png)
 
+#### Using PKCE
+
+The javascript adapter for keycloak has built-in support for using PKCE. See the documentation under the init method [here](https://www.keycloak.org/docs/latest/securing_apps/#methods), specifically the `pkceMethod`. For example, when initializing the adapter you can call:
+
+`keycloak.init({ pkceMethod: 'S256' })`
+
+to use PKCE. Use the 'S256' method for you public client.
+
+If not using the adapter, you can use a custom implementation. This will require 4 steps:
+
+1. Create a `code_verifier` (cryptographically secure string)
+2. Hash the code verifier with the SHA256 method to create a `code_challenge`
+3. Send the code challenge and code challenge method (S256) as query parameters when redirecting users to the authorization endpoint
+4. When exchanging the received code for an access token, send the initial `code_verifier` to ensure your applicatin initiated the current exchange.
+
+For an example of a custom PKCE implementation, see [here](https://github.com/bcgov/sso-requests/blob/dev/app/utils/openid.ts#L20) for generating the authentication URL and [here](https://github.com/bcgov/sso-requests/blob/dev/app/utils/openid.ts#L49) for exchanging the received code for an access token.
 
 ### Setting Up your Redirect URIs
 
