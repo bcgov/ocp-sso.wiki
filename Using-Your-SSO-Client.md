@@ -47,11 +47,7 @@ See the diagram below for use cases where each option is appropriate.
 
 #### Using PKCE
 
-The javascript adapter for keycloak has built-in support for using PKCE. See the documentation under the init method [here](https://www.keycloak.org/docs/latest/securing_apps/#methods), specifically the `pkceMethod`. For example, when initializing the adapter you can call:
-
-`keycloak.init({ pkceMethod: 'S256' })`
-
-to use PKCE. Use the 'S256' method for you public client.
+The javascript adapter for keycloak has built-in support for using PKCE. See the documentation under the init method [here](https://www.keycloak.org/docs/latest/securing_apps/#methods), specifically the `pkceMethod`. For example, when initializing the adapter you can call `keycloak.init({ pkceMethod: 'S256' })` to use PKCE. Use the 'S256' method for you public client.
 
 If not using the adapter, you can use a custom implementation. This will require 4 steps:
 
